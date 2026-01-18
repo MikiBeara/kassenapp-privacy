@@ -1,11 +1,11 @@
-# Datenschutzerklärung – KassenApp
+# Datenschutzerklärung – Kassenbuch
 
 Stand: 18.01.2026
 
-Diese Datenschutzerklärung informiert darüber, wie die App **„KassenApp“** personenbezogene Daten verarbeitet.
+Diese Datenschutzerklärung informiert darüber, wie die App **„Kassenbuch“** personenbezogene Daten verarbeitet.
 
 ## 1. Verantwortlicher
-Privatperson (Anbieter der App)  
+Privatperson (Anbieter der App) M.Beric 
 Kontakt (Support): **appsinfo@posteo.de**
 
 ## 2. Grundsatz: Lokale Speicherung
